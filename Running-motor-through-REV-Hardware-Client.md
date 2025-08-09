@@ -15,6 +15,22 @@ Using a testbed NOT a robot
 ## Attempt 1
 - https://docs.revrobotics.com/brushless/spark-max/troubleshooting
 <img width="1223"  alt="image" src="https://github.com/user-attachments/assets/44d0937c-ad90-445c-9d58-ddef608e9f15" />
+
 - Disconnected Can wires, turned off PDH, disconnected motor controller from computer, reconnected the motor controller to the computer and turned on the PDH again, yet it still did not work.
 
+## Attempt 2
+
+- same link as Attempt 1
+<img width="1224"  alt="image" src="https://github.com/user-attachments/assets/eccc7a18-e8b1-4a0a-a0d7-deccf410c18f" />
+
+- cleared sticky faults but the motor was still not running.
+
+- sticky faults
+<img width="2559"  alt="image" src="https://github.com/user-attachments/assets/1c383d31-0474-4ef0-8f1c-276604f49bf4" />
+
+## Attempt 3
+
+- pulled the fuse and checked conductivity
+
 # Solution
+swap out the motor controller
