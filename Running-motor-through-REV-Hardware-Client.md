@@ -11,5 +11,10 @@ The motor is not moving when we click the run motor button, even with a valid si
 https://docs.revrobotics.com/brushless/spark-max/status-led
 # How to reproduce 
 Using a testbed NOT a robot
+# Notes
+## Attempt 1
+- https://docs.revrobotics.com/brushless/spark-max/troubleshooting
+<img width="1223"  alt="image" src="https://github.com/user-attachments/assets/44d0937c-ad90-445c-9d58-ddef608e9f15" />
+- Disconnected Can wires, turned off PDH, disconnected motor controller from computer, reconnected the motor controller to the computer and turned on the PDH again, yet it still did not work.
 
 # Solution
