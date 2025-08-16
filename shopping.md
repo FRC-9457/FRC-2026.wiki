@@ -12,7 +12,7 @@
 * Shared online document storage (skip for now)
 * CAN extensions and wires (we have already)
 * Gearboxes 4x (https://www.revrobotics.com/maxplanetary-system-kit/#:~:text=The%20MAXPlanetary%20System%20is%20a%20cartridge-based%20modular%20planetary,torque%20density%20unavailable%20in%20FRC%20up%20until%20now.)
-* Tubing
+* Tubing 2in. x1in. 1/16in. 20x (https://andymark.com/products/pre-drilled-box-tube-extrusion?variant=44493433831596)
 * Straight wago connecters
 * Bracket
 * Spare motors/ motor controllers
