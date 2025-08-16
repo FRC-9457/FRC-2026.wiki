@@ -19,7 +19,7 @@
 * Shaft (https://andymark.com/products/robits-hex-shafts?variant=44493415809196) 12in. 4x
 * acrylic (try and get from shop)
 * bearings/collars (may get as spares)
-* timing belts/wheels (have timing belts, but not wheels)
+* timing belts/wheels [have timing belts, but not wheels (wheels have 5mm pitch)]
 * sprocket
 * shaft collar (may also get those as spares)
 * rubber wheels (we have enough)
