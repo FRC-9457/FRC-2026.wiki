@@ -17,10 +17,10 @@
 * Bracket
 * Spare motors/ motor controllers (we have already)
 * Shaft (https://andymark.com/products/robits-hex-shafts?variant=44493415809196) 12in. 4x
-* acrylic (try and get from shop)
+* Acrylic (try and get from shop)
 * bearings/collars (may get as spares)
-* timing belts/wheels [have timing belts, but not wheels (wheels have 5mm pitch)]
-* sprocket
-* shaft collar (may also get those as spares)
-* rubber wheels (we have enough)
-* hinges
+* Timing belts/wheels [have timing belts, but not wheels (wheels have 5mm pitch)]
+* Sprocket
+* Shaft collar (may also get those as spares)
+* Rubber wheels (we have enough)
+* Hinges (we have them already)
