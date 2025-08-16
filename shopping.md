@@ -15,7 +15,7 @@
 * Tubing 2in. x1in. 1/16in. 10x (https://andymark.com/products/pre-drilled-box-tube-extrusion?variant=44493433831596)  10x https://www.revrobotics.com/MAXTube-1x1/
 * Straight wago connecters 50x (https://andymark.com/products/wago-221-series-inline-splicing-connector-with-lever?_pos=2&_psq=wago+connectors&_ss=e&_v=1.0)
 * Bracket
-* Spare motors/ motor controllers
+* Spare motors/ motor controllers (we have already)
 * Shaft
 * acrylic (try and get from shop)
 * bearings/collars
