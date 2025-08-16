@@ -16,7 +16,7 @@
 * Straight wago connecters 50x (https://andymark.com/products/wago-221-series-inline-splicing-connector-with-lever?_pos=2&_psq=wago+connectors&_ss=e&_v=1.0)
 * Bracket
 * Spare motors/ motor controllers (we have already)
-* Shaft
+* Shaft (https://andymark.com/products/robits-hex-shafts?variant=44493415809196) 12in. 4x
 * acrylic (try and get from shop)
 * bearings/collars
 * timing belts/wheels (have timing belts, but not wheels)
