@@ -21,6 +21,6 @@
 * bearings/collars (may get as spares)
 * timing belts/wheels (have timing belts, but not wheels)
 * sprocket
-* shaft collar
+* shaft collar (may also get those as spares)
 * rubber wheels (we have enough)
 * hinges
