@@ -19,8 +19,8 @@
 * Shaft
 * acrylic (try and get from shop)
 * bearings/collars
-* timing belts/wheels
+* timing belts/wheels (have timing belts, but not wheels)
 * sprocket
 * shaft collar
-* rubber wheels
+* rubber wheels (we have enough)
 * hinges
