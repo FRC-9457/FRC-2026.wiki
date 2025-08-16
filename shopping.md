@@ -21,6 +21,6 @@
 * bearings/collars (may get as spares)
 * Timing belts/wheels [have timing belts, but not wheels (wheels have 5mm pitch)]
 * Sprocket
-* Shaft collar (may also get those as spares)
+* Shaft collar (may also get those as spares)https://www.revrobotics.com/Shaft-Collars-0.5in-Hex-Bore/?searchid=0&search_query=shaft+collar 4x
 * Rubber wheels (we have enough)
 * Hinges (we have them already)
