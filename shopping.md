@@ -34,7 +34,7 @@
 
 # Amazon
 * [X] Mushroom/Velcro with tape side 1x (https://www.amazon.com/Reclosable-Fastener-Adhesive-Mounting-Outdoor/dp/B08R3BFZ27/ref=asc_df_B08R3BFZ27?tag=bingshoppinga-20&linkCode=df0&hvadid=80882938826593&hvnetw=o&hvqmt=e&hvbmt=be&hvdev=c&hvlocint=&hvlocphy=81738&hvtargid=pla-4584482467301266&th=1)
-* [X] Long HDMI cable 15ft  (https://www.amazon.com/Cables-Direct-Online-High-Speed-Gold-Plated/dp/B07B9JD7DS/ref=asc_df_B07B9HY649?tag=bingshoppinga-20&linkCode=df0&hvadid=80539324525635&hvnetw=o&hvqmt=e&hvbmt=be&hvdev=c&hvlocint=&hvlocphy=81738&hvtargid=pla-4584138865344239&th=1)
+* [X] (*Dixie found one for us*) Long HDMI cable 15ft  (https://www.amazon.com/Cables-Direct-Online-High-Speed-Gold-Plated/dp/B07B9JD7DS/ref=asc_df_B07B9HY649?tag=bingshoppinga-20&linkCode=df0&hvadid=80539324525635&hvnetw=o&hvqmt=e&hvbmt=be&hvdev=c&hvlocint=&hvlocphy=81738&hvtargid=pla-4584138865344239&th=1)
 
 # Home Depot
 * [ ] (*Dixie says we have these already*) Hooks for toolbox 5x (https://www.homedepot.com/p/Everbilt-1-4-in-Black-Steel-Pegboard-Plier-Holders-4-Pack-17958/202249704)
