@@ -1,15 +1,15 @@
+# TODO
 * The Order yuh
 * 3/8 long sockets
 * "Screwdriver" For those sockets
 * Screwdriver-style long 1/8" and 5/32"
 * Wiring connecters 2-pin and 3-pin (maybe?)
 * Safety light bottom
-* Laptop duh
 * Shared online document storage (skip for now)
-* Bracket
 * bearings/collars (may get as spares)
 * Timing belts/wheels [have timing belts, but not wheels (wheels have 5mm pitch)]
-
+* Other brackets
+* Extra programming laptop?
 
 # Things We Already Have
 * Rubber wheels (we have enough)
