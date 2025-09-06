@@ -9,3 +9,6 @@
 * If using PTFE tape, the tape should be applied counterclockwise. 
 * Cable cutter is the best tool to cut the tubing
 
+# TODOs
+* Order 18 AWG Wire (not a lot needed)
+* Maybe order pressure release valve (I don't think we need this)
